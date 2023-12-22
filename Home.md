@@ -26,7 +26,7 @@ Final assembly:
 
 Setup:
 
-After the print I assembled the final build with components made up of three compartments: the top compartment containing a tub for water- water pump and house, the bottom compartment housing the operational components such as the Arduino and necessary wiring, and the last compartment containing the soil, seeds of the plants, moisture sensor and UV-lighting enclosed in a PVC Plastic case. 
+After the print I assembled the final build made up of three compartments: the top compartment containing a tub for water and water pump and light sensor, the bottom compartment housing the operational components such as the Arduino and necessary wiring, and the last compartment containing the soil, seeds of the plants, moisture sensor and UV-lighting enclosed in a PVC Plastic case. 
 
 
 
